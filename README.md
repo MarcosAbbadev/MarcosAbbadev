@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1463E6,100:6ED2B6&height=200&section=header&text=Karodis&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20em%20forma%C3%A7%C3%A3o%20%E2%80%A2%20Infraestrutura%20de%20TI&descAlignY=58&descSize=18" width="100%" alt="Banner Karodis"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1463E6,100:6ED2B6&height=200&section=header&text=Karodis&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20em%20forma%C3%A7%C3%A3o%20%E2%80%A2%20Infraestrutura%20de%20TI&descAlignY=58&descSize=18" width="100%" alt="Banner Marcos"/>
 </div>
 
 <h3 align="center">
@@ -17,7 +17,7 @@
 
 **Sobre mim**
 
-- 👋 Oi, eu sou o **Karodis**, estudante de **Análise e Desenvolvimento de Sistemas** na Cruzeiro do Sul Virtual.
+- 👋 Oi, eu sou o **Marcos**, estudante de **Análise e Desenvolvimento de Sistemas** na Cruzeiro do Sul Virtual.
 - 🎯 Objetivo: começar a carreira em **desenvolvimento de software e dados**, unindo programação com a base sólida que tenho em infraestrutura.
 - 🛠️ Python · JavaScript · Java · SQL · MongoDB.
 - 🌐 Inglês intermediário-avançado (B2).
